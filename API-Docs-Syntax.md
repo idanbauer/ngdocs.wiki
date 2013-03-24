@@ -8,7 +8,7 @@ You can find syntax instructions here:
  [showdown syntax guide](http://softwaremaniacs.org/playground/showdown-highlight/) 
  (see combox on right hand corner for syntax guide).  
  Wrap your code samples in 
-  <pre><pre></pre>
+  `<pre></pre>`
   
 ### links
 
