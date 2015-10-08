@@ -59,7 +59,7 @@ To document a directive you need to create the following header in your Javascri
     /**
     * @ngdoc directive // Mark the object as a directive 
     * @name pl.directive:entityPage //start with the module name. the second part is always directive. the directive name goes after the the column
-    * @restrict AC //the elements the directive is restricted to.
+    * @restrict 'AC' //the elements the directive is restricted to.
     * @element ANY //will create a usage example combined with restrict
     * @priority 1000 //The higher the priority the sooner the directive gets compiled.
     * @scope  //add this attribute if you create a scope in your directive.
